@@ -1,0 +1,21 @@
+{
+  "name": "spell-checker",
+  "version": "1.0.0",
+  "description": "A simple command-line spell checker built in Node.js",
+  "type": "module",
+  "main": "spellchecker.js",
+  "bin": {
+    "spell-check": "./spellchecker.js"
+  },
+  "scripts": {
+    "start": "node spellchecker.js dictionary.txt sample.txt"
+  },
+  "keywords": [
+    "spell",
+    "checker",
+    "cli",
+    "node"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
